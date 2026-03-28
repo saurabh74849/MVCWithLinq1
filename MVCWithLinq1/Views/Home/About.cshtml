@@ -1,0 +1,184 @@
+﻿@{
+    ViewBag.Title = "About";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About - Student Management System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: #2c3e50;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+            .nav-links a:hover {
+                text-decoration: underline;
+            }
+
+        /* Header Section */
+        .header {
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+            .header h1 {
+                font-size: 36px;
+                margin-bottom: 10px;
+            }
+
+        /* About Content */
+        .about {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+            .about h2 {
+                margin-bottom: 15px;
+                color: #2c3e50;
+            }
+
+            .about p {
+                margin-bottom: 20px;
+                line-height: 1.6;
+            }
+
+        /* Cards */
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            flex: 1 1 250px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #2c3e50;
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+            .btn:hover {
+                background: #1a252f;
+            }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h2>SMS Portal</h2>
+        <div class="nav-links">
+            @Html.ActionLink("Home", "Index", "Home", new { area = "" })
+            @Html.ActionLink("About", "About", "Home", new { area = "" })
+            @Html.ActionLink("Contact", "Contact", "Home", new { area = "" })
+            @Html.ActionLink("Display Students", "DisplayStudents", "Student")
+
+        </div>
+        </div>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>About Our System</h1>
+        <p>Learn more about our Student Management System</p>
+    </div>
+
+    <!-- About Content -->
+    <div class="about">
+
+        <h2>Who We Are</h2>
+        <p>
+            Our Student Management System is designed to simplify academic and administrative tasks.
+            It helps institutions efficiently manage student data, attendance, and performance in one place.
+        </p>
+
+        <h2>What We Offer</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Easy Management</h3>
+                <p>Manage student records quickly with a user-friendly interface.</p>
+            </div>
+
+            <div class="card">
+                <h3>Accurate Tracking</h3>
+                <p>Track attendance and performance without errors.</p>
+            </div>
+
+            <div class="card">
+                <h3>Secure System</h3>
+                <p>Your data is protected with secure handling and storage.</p>
+            </div>
+
+        </div>
+
+        <br>
+
+        <a class="btn" onclick="showInfo()">Know More</a>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>© 2026 Student Management System</p>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        function showInfo() {
+            alert("This system is built to make student management simple and efficient!");
+        }
+    </script>
+
+</body>
+</html>
